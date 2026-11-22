@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عمرو هيبة | Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Tahoma,Arial}
+body{background:#eef2f7;color:#111}
+header{background:#0f172a;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+header b{font-size:22px} header b span{color:#10b981}
+header a{background:#10b981;color:#fff;padding:9px 15px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:14px}
+.hero{background:#fff;margin:15px;border-radius:25px;padding:28px 20px;text-align:center}
+.hero h1{font-size:29px} .hero h2{font-size:22px;margin:8px 0}
+.hero p{color:#555;line-height:1.8;margin:10px 0}
+.tag{display:inline-block;background:#e2e8f0;padding:9px 16px;border-radius:30px;margin:4px;font-weight:bold}
+.card{background:#fff;margin:15px;border-radius:25px;padding:22px}
+.card h3{font-size:23px;text-align:center;margin-bottom:12px}
+.why{display:flex;gap:10px;text-align:center}
+.why div{flex:1;background:#f8fafc;border-radius:15px;padding:14px;font-weight:bold}
+.proj{background:#f8fafc;border-radius:20px;padding:18px;margin:14px 0;text-align:center}
+.proj h4{font-size:20px} .proj p{color:#666;margin:8px 0;line-height:1.6}
+.offer{background:#fef3c7;border:1px dashed #f59e0b;border-radius:12px;padding:10px;margin:10px 0;font-weight:bold;color:#92400e}
+.btn{display:inline-block;padding:13px 20px;border-radius:30px;text-decoration:none;font-weight:bold;margin:5px;color:#fff}
+.g{background:#10b981} .d{background:#0f172a} .b{background:#2563eb} .o{background:#f97316}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:15px;margin:10px 0;overflow:hidden}
+summary{padding:15px;cursor:pointer;font-weight:bold;list-style:none}
+summary::-webkit-details-marker{display:none}
+details[open] summary{background:#0f172a;color:#fff}
+.inner{padding:16px;text-align:right}
+.item{display:flex;justify-content:space-between;background:#fff;padding:12px;border-radius:12px;margin:7px 0;font-weight:bold;border:1px solid #eee}
+.item span{color:#0a7a42}
+input,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #ddd;margin:7px 0}
+.center{text-align:center}
+footer{background:#0f172a;color:#fff;text-align:center;padding:18px}
+</style>
+</head>
+<body>
+<header><b>PORT<span>FOLIO</span></b><a href="#free">💻 برامج مجانية</a></header>
+
+<div class="hero">
+<h1>أهلا، أنا عمرو هيبة</h1>
+<h2>Front-End Developer | مصمم واجهات</h2>
+<p>بساعد الناس والشركات إنهم يبقى عندهم موقع احترافي، سريع، وشكله يخلي أي حد يثق فيهم من أول ثانية.</p>
+<span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">برامج ويندوز</span><br><br>
+<a class="btn g" href="https://wa.me/201208961269?text=عايز%20موقع%20زي%20ده">اطلب موقعك 💬</a>
+</div>
+
+<div class="card"><h3>ليه تختارني؟</h3><div class="why"><div>⚡<br>سريع</div><div>🎯<br>دقيق</div><div>📱<br>يشتغل على الموبايل</div></div></div>
+
+<div class="card" id="projects">
+<h3>🚀 مشاريعي - كل مشروع صفحة هبوط لإعلان ممول</h3>
+<p class="center" style="color:#666">دوس على أي مشروع، هيفتحلك النموذج كامل، وتقدر تعمل عليه إعلان ممول باللينك بتاعه</p>
+
+<!-- المطعم -->
+<div class="proj" id="restaurant">
+<h4>🍔 صفحة هبوط لمطعم</h4>
+<p>صفحة بتخلي العميل يطلب على واتساب في 10 ثواني</p>
+<div class="offer">🔥 عرض الإعلان: خصم 20% على أول طلب + توصيل سريع</div>
+<p>⭐⭐⭐⭐⭐ 4.9 - أكتر من 500 عميل طلبوا من هنا</p>
+<details><summary>👀 شوف النموذج - دوس هنا</summary><div class="inner">
+<div class="item">برجر دبل تشيز <span>180ج</span></div>
+<div class="item">فراخ كرسبي <span>150ج</span></div>
+<div class="item">بيتزا مارجريتا <span>200ج</span></div>
+<div class="item">شاورما سوري <span>130ج</span></div>
+<div class="item">عصير مانجو <span>60ج</span></div><br>
+<a class="btn g" href="https://wa.me/201208961269?text=عايز%20اطلب%20من%20المطعم">اطلب دلوقتي على واتساب</a>
+</div></details>
+<a class="btn g" href="https://wa.me/201208961269?text=عايز%20صفحة%20هبوط%20مطعم%20زي%20دي">اطلب زيها 💬</a>
+<p style="font-size:13px;color:#888;margin-top:8px">لينك إعلان المطعم: موقعك.com/#restaurant</p>
+</div>
+
+<!-- الصيدلية -->
+<div class="proj" id="pharmacy">
+<h4>💊 موقع صيدلية</h4>
+<p>اطلب الدوا من البيت ويوصلك لحد عندك</p>
+<div class="offer">🚑 عرض الإعلان: توصيل مجاني لأول طلب + خدمة 24 ساعة</div>
+<details><summary>👀 شوف النموذج - دوس هنا</summary><div class="inner">
+<input placeholder="اكتب اسم الدوا هنا">
+<textarea placeholder="اكتب الروشتة هنا"></textarea>
+<a class="btn g" href="https://wa.me/201208961269?text=عايز%20اطلب%20دوا">ابعت الطلب على واتساب</a>
+<p>📞 طوارئ: 01208961269</p>
+</div></details>
+<a class="btn g" href="https://wa.me/201208961269?text=عايز%20موقع%20صيدلية%20زي%20ده">اطلب زيها 💬</a>
+<p style="font-size:13px;color:#888;margin-top:8px">لينك إعلان الصيدلية: موقعك.com/#pharmacy</p>
+</div>
+
+<!-- السنتر -->
+<div class="proj" id="center">
+<h4>📚 موقع سنتر تعليمي</h4>
+<p>مواعيد الحصص والحجز أونلاين للطلاب</p>
+<div class="offer">🎓 عرض الإعلان: أول حصة مجانية + خصم لأصحابك</div>
+<details><summary>👀 شوف النموذج - دوس هنا</summary><div class="inner">
+<div class="item">فيزياء - 3 ثانوي - السبت والثلاثاء 5م <span>250ج</span></div>
+<div class="item">رياضة - 3 ثانوي - الأحد والأربعاء 4م <span>250ج</span></div>
+<div class="item">إنجليزي - 3 ثانوي - الاثنين والخميس 6م <span>200ج</span></div><br>
+<a class="btn g" href="https://wa.me/201208961269?text=عايز%20احجز%20في%20السنتر">احجز مكانك</a>
+</div></details>
+<a class="btn g" href="https://wa.me/201208961269?text=عايز%20موقع%20سنتر%20زي%20ده">اطلب زيها 💬</a>
+<p style="font-size:13px;color:#888;margin-top:8px">لينك إعلان السنتر: موقعك.com/#center</p>
+</div>
+</div>
+
+<div class="card" id="free">
+<h3>💻 الإضافات المجانية</h3>
+<p class="center">كل البرامج مجانية 100% - من المواقع الرسمية</p>
+<details><summary>💻 برامج كمبيوتر ويندوز</summary><div class="inner">
+<div class="item">WinRAR - فك الضغط <span>📦</span></div>
+<a class="btn o" href="https://www.win-rar.com/download.html">⬇ تحميل مجاني</a>
+<div class="item">VLC - مشغل صوت وفيديو <span>🎵</span></div>
+<a class="btn g" href="https://www.videolan.org/vlc/">⬇ تحميل مجاني</a>
+<div class="item">Audacity - تسجيل وتعديل الصوت <span>🎙️</span></div>
+<a class="btn g" href="https://www.audacityteam.org/download/">⬇ تحميل مجاني</a>
+</div></details>
+<details><summary>🌐 برامج الانترنت</summary><div class="inner">
+<div class="item">Google Chrome - أسرع متصفح <span>🌐</span></div>
+<a class="btn b" href="https://www.google.com/chrome/">⬇ تحميل مجاني</a>
+<div class="item">Zoom - اجتماعات ومكالمات <span>📹</span></div>
+<a class="btn b" href="https://zoom.us/download">⬇ تحميل مجاني</a>
+</div></details>
+<details><summary>📱 برامج اندرويد</summary><div class="inner">
+<div class="item">WhatsApp للاندرويد - تطبيق المراسلة الأشهر <span>💬</span></div>
+<a class="btn o" href="https://play.google.com/store/apps/details?id=com.whatsapp">⬇ تحميل مجاني</a>
+<div class="item">VLC للاندرويد - مشغل فيديو وصوت <span>🎬</span></div>
+<a class="btn o" href="https://play.google.com/store/apps/details?id=org.videolan.vlc">⬇ تحميل مجاني</a>
+</div></details>
+<p class="center" style="margin-top:12px">عايز برنامج معين مش موجود؟</p>
+<div class="center"><a class="btn g" href="https://wa.me/201208961269?text=عايز%20برنامج%20معين">كلمني واتساب وأنا أجيبهولك 💬</a></div>
+</div>
+
+<div class="card" id="contact">
+<h3>تواصل معي</h3>
+<p class="center">عايز موقع زي ده؟ أو عايز برنامج معين؟ كلمني دلوقتي</p><br>
+<div class="center">
+<a class="btn g" href="https://wa.me/201208961269">واتساب 💬 01208961269</a>
+<a class="btn b" href="https://facebook.com/elmnshaw">فيسبوك 👍</a>
+</div>
+</div>
+<footer>© 2026 عمرو هيبة - Amr Hiba | جميع الحقوق محفوظة</footer>
+</body>
+</html>
